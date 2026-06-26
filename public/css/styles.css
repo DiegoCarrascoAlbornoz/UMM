@@ -1,0 +1,61 @@
+
+
+:root {
+  --mario-red: #e52521;
+  --mario-blue: #049cd8;
+  --mario-yellow: #fbd000;
+  --mario-green: #43b047;
+  --mario-dark: #1a1a2e;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #fafafa;
+}
+
+
+.mario-nav {
+  background: linear-gradient(90deg, var(--mario-red), #c41818);
+  box-shadow: 0 2px 12px rgba(0,0,0,.15);
+}
+.mario-nav .brand-text { font-family: 'Trebuchet MS', sans-serif; letter-spacing: 1px; }
+
+
+.mario-hero {
+  min-height: 70vh;
+  background:
+    linear-gradient(rgba(4,156,216,.85), rgba(229,37,33,.85)),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60"><rect width="60" height="60" fill="%23049cd8"/><circle cx="30" cy="30" r="3" fill="white" opacity=".3"/></svg>');
+  background-size: cover, 60px 60px;
+}
+.mario-hero h1 { text-shadow: 4px 4px 0 rgba(0,0,0,.3); }
+
+
+.game-card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.game-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.18);
+}
+.game-img {
+  height: 200px;
+  object-fit: cover;
+}
+.placeholder-img {
+  background: linear-gradient(135deg, var(--mario-blue), var(--mario-red));
+  color: white;
+  font-size: 4rem;
+}
+
+
+.mario-footer {
+  background: var(--mario-dark);
+  color: #f1f1f1;
+}
+
+
+.btn-warning { font-weight: 700; }
